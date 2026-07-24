@@ -1,0 +1,4 @@
+# Ignore generated outputs
+ALL_DATE_OUTPUTS.zip
+tiles/
+sentinel/
